@@ -3,7 +3,7 @@
 A modern, full-stack food tracking application built with TanStack Start, React 19, and PostgreSQL. Track your food consumption with a beautiful, responsive interface featuring comprehensive nutritional information and expiration date management.
 
 > 📺 **Featured on AWS Kiro YouTube Channel**  
-> This project is showcased in a tutorial video on the [AWS Kiro YouTube channel](https://www.youtube.com/@kirodotdev), demonstrating modern full-stack development with TanStack Start and PostgreSQL.
+> This project is showcased in a tutorial video on the [AWS Kiro YouTube channel](https://www.youtube.com/@kirodotdev), demonstrating modern full-stack development with TanStack Start, Kiro and PostgreSQL.
 
 ## ✨ Features
 
